@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aki | Cloud Solution Architect</title>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const hour = new Date().getHours();
+            if (hour >= 6 && hour < 18) {
+                document.body.classList.add("day-theme");
+            } else {
+                document.body.classList.add("night-theme");
+            }
+        });
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Aki</h1>
+        <h2>Cloud Solution Architect</h2>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h3>About Me</h3>
+        <p>I am a Cloud Solution Architect with experience in Azure, cloud security, DevOps, automation, and architectural best practices. I design scalable, secure, and cost-efficient cloud solutions.</p>
+    </section>
+
+    <section id="skills">
+        <h3>Skills</h3>
+        <ul>
+            <li>Azure Architecture & Governance</li>
+            <li>DevOps (CI/CD, GitHub Actions)</li>
+            <li>Cloud Security & CISSP Preparation</li>
+            <li>Node.js Backend Development</li>
+            <li>Containers, Kubernetes, Infrastructure as Code</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h3>Projects</h3>
+        <ul>
+            <li><strong>Enterprise Landing Zone</strong> – Azure blueprint for large-scale deployments.</li>
+            <li><strong>CI/CD Automation</strong> – GitHub Actions pipelines for multi-environment deployments.</li>
+            <li><strong>Cloud Cost Optimization Framework</strong> – Governance model to reduce cloud spending.</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h3>Contact</h3>
+        <p>Email: your-email@example.com</p>
+        <p>GitHub: https://github.com/your-github</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Aki | Cloud Architect Portfolio</p>
+    </footer>
+</body>
+</html>
